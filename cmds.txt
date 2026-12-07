@@ -1,0 +1,123 @@
+ 408  cd desktop
+  409  pwd
+  410  mkdir aws
+  411  mkdir deepak
+  412  cd deepak
+  413  touch sid.txt
+  414  cat >sid.txt
+  415  cat sid.txt
+  416  cat >>sid.txt
+  417  cat sid.txt
+  418  git init
+  419  git add .
+  420  ls
+  421  git add .
+  422  git commit -m "123" .
+  423  git status
+  424  git remote add origin https://github.com/sidhuelipe-art/merge.git
+  425  git push origin master
+  426  git push origin master
+  427  clear
+  428  git init
+  429  git branch dev
+  430  git switch dev
+  431  ls
+  432  touch rak.txt
+  433  git add .
+  434  git commit -m "456" .
+  435  git checkout -b prod
+  436  ls
+  437  touch tej.txt
+  438  git add .
+  439  git commit -m "235" .
+  440  ls
+  441  git merge prod
+  442  clear
+  443  git branch dev
+  444  git switch dev
+  445  ls
+  446  touch dev.txt
+  447  git add .
+  448  git commit -m "123" .
+  449  git checkout -b prod
+  450  touch prod.txt
+  451  cat >prod.txt
+  452  git checkout -b prod
+  453  git switch master
+  454  git merge prod
+  455  ls
+  456  git switch dev
+  457  ls
+  458  git switch prod
+  459  ls
+  460  git switch master
+  461  ls
+  462  git remote add origin https://github.com/sidhuelipe-art/merge.git
+  463  git remote add origin https://github.com/sidhuelipe-art/merge.git
+  464  git push origin master
+  465  git switch prod
+  466  git push origin master
+  467  ls
+  468  git switch dev
+  469  touch hjkasbd.txt
+  470  cat >hjkasbd.txt
+  471  ls
+  472  rm -rf d*
+  473  ls
+  474  rm -rf p*
+  475  rm -rf r*
+  476  ls
+  477  git push origin master
+  478  rm -rf s*
+  479  ls
+  480  git push origin master
+  481  ls
+  482  git remote add origin https://github.com/sidhuelipe-art/merge.git
+  483  git switch master
+  484  git merge prod
+  485  cd desktop
+  486  mkdir branch
+  487  cd branch
+  488  touch master.txt
+  489  cat >master.txt
+  490  cat master.txt
+  491  git init
+  492  git add .
+  493  git add .
+  494  git commit -m "123" .
+  495  git branch dev
+  496  git switch dev
+  497  touch dev.txt
+  498  cat >dev.txt
+  499  cd desktop
+  500  cd branch
+  501  ls
+  502  git checkout  -b prod
+  503  touch prod.txt
+  504  hellooo
+  505  cat >prod.txt
+  506  git add .
+  507  git switch dev
+  508  git add .
+  509  git commit -m "234" .
+  510  git switch prod
+  511  git add .
+  512  git commit -m "564" .
+  513  git switch master
+  514  git merge prod
+  515  git remote add origin https://github.com/sidhuelipe-art/Branch.git
+  516  git push origin master
+  517  git switch prod
+  518  ls
+  519  git add .
+  520  git commit -m "123" .
+  521  git switch dev
+  522  ls
+  523  git switch master
+  524  git merge dev
+  525  ls
+  526  git push origin master
+  527  git switch prod
+  528  git merge dev
+  529  ls
+  530  history
